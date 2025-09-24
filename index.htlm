@@ -1,0 +1,31 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIMONE SHOP</title>
+</head>
+<body>
+```html
+<nav>
+    <a href="index.html">Accueil</a> |
+    <a href="produits.html">Produits</a> |
+    <a href="contact.html">Contact</a>
+</nav>
+```
+    <h1>Bienvenue dans notre boutique !</h1>
+    <p>Découvrez notre nouvelle collection de vêtements, chaussures et accessoires.</p>
+    <p>Nos produits sont sélectionnés avec soin pour vous offrir qualité et style.</p>
+    <a href="#">
+        <img src="chaussures.jpg" alt="Chaussures élégantes pour femme">
+    </a>
+</body>
+</html>
+```
+```html
+<p><a href="contact.html">Contactez-nous</a></p>
+```
+```html
+<p><a href="produits.html">Voir tous nos produits</a></p>
+```

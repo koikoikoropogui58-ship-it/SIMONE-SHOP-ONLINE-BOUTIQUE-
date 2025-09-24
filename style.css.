@@ -1,0 +1,78 @@
+### Étape 1 : Créer le fichier CSS
+
+Pour séparer le style (le CSS) du contenu (le HTML), on va créer un nouveau fichier. C'est une bonne pratique en programmation pour que le code reste organisé.
+
+1.  Dans votre application **Acode**, créez un nouveau fichier.
+2.  Appelez-le **`style.css`**.
+
+### Étape 2 : Écrire le premier code CSS
+
+Copiez-collez ce code dans le nouveau fichier **`style.css`**.
+
+```css
+body {
+    font-family: sans-serif;
+    background-color: #f0f0f0;
+    margin: 40px;
+    padding: 0;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    font-size: 2.5em;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+}
+
+p {
+    color: #666;
+    line-height: 1.6;
+    text-align: justify;
+}
+```
+
+### Explication du code :
+
+  * `body` : On définit le style de toute la page.
+      * `font-family` : Change la police du texte pour qu'elle soit plus lisible.
+      * `background-color` : Ajoute une couleur de fond très claire.
+  * `h1` : On stylise le titre principal.
+      * `color` : Donne une couleur grise foncée au titre.
+      * `text-align: center` : Centre le titre sur la page.
+      * `border-bottom` : Ajoute une ligne en dessous du titre pour le souligner.
+  * `p` : On stylise les paragraphes de texte.
+      * `color` : Donne une couleur grise au texte.
+      * `line-height` : Ajoute de l'espace entre les lignes pour améliorer la lisibilité.
+
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIMONE SHOP</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <h1>Bienvenue dans notre boutique !</h1>
+    <p>Découvrez notre nouvelle collection de vêtements, chaussures et accessoires.</p>
+    <p>Nos produits sont sélectionnés avec soin pour vous offrir qualité et style.</p>
+
+</body>
+</html>
+```
+```css
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+```

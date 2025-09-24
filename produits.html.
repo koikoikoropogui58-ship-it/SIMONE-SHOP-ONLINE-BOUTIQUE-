@@ -1,0 +1,36 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produits - SIMONE SHOP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+```html
+<nav>
+    <a href="index.html">Accueil</a> |
+    <a href="produits.html">Produits</a> |
+    <a href="contact.html">Contact</a>
+</nav>
+```
+    <h1>Nos produits</h1>
+    
+    <div>
+        <h2>Sac à main en cuir</h2>
+        <img src="sac.jpg" alt="Sac à main en cuir élégant">
+        <p>Ce sac élégant et pratique est parfait pour toutes les occasions. Il est fait de cuir de haute qualité avec des finitions soignées.</p>
+        <p>Prix : 350.000 GNF</p>
+    </div>
+
+    <div>
+        <h2>Chaussures de sport</h2>
+        <img src="chaussures_sport.jpg" alt="Paire de chaussures de sport blanches">
+        <p>Confortables et tendance, ces chaussures de sport s'adapteront à votre style de vie actif. Disponibles en plusieurs tailles.</p>
+        <p>Prix : 200.000 GNF</p>
+    </div>
+
+</body>
+</html>
+```
